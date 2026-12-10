@@ -4,12 +4,14 @@ Cybersecurity Engineering master's student at Politecnico di Torino, with a
 bachelor's in Computer Engineering from Sharif University of Technology. I work
 on AI security, network security and low-level systems.
 
-Recently I built an LLM agent, red-teamed it against prompt injection and
-defended it with a guard model. Before that I administered Linux servers and
+Recently I built [review-triage-agent](https://github.com/Arad-Afzali/review-triage-agent),
+my best project so far: an LLM agent that I red-teamed against prompt injection
+and defended with a guard model. Before that I administered Linux servers and
 hosting infrastructure.
 
 ### Security
 
+- [review-triage-agent](https://github.com/Arad-Afzali/review-triage-agent): LLM agent that triages product reviews, built to withstand prompt injection, with a fine-tuned guard model, a hardcoded refund gate and rule-based checks, running locally on Qwen3 through Ollama
 - [secure-messaging-client-side](https://github.com/Arad-Afzali/secure-messaging-client-side) / [server-side](https://github.com/Arad-Afzali/secure-messaging-server-side): end-to-end encrypted chat in Python with X25519, AES-256-GCM, signed keys and TLS
 - [DDoS-attacks-detection](https://github.com/Arad-Afzali/DDoS-attacks-detection): ML pipeline that detects and characterizes DDoS attacks (group project, ML4N course)
 - [AES-File-Encryptor-Decryptor](https://github.com/Arad-Afzali/AES-File-Encryptor-Decryptor) and [RSA-Encryption-Decryption](https://github.com/Arad-Afzali/RSA-Encryption-Decryption): an AES-256-GCM file and text encryptor with password support, and a hybrid RSA-OAEP encryption and signing tool, both with a Tkinter GUI
