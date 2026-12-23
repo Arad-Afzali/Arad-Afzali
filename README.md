@@ -20,6 +20,11 @@ hosting infrastructure.
 
 - [freertos-timeline-scheduler](https://github.com/Arad-Afzali/freertos-timeline-scheduler): timeline-driven cyclic executive scheduler for FreeRTOS on ARM Cortex-M3, tested on QEMU
 
+### Apps
+
+- [notcharium](https://github.com/Arad-Afzali/notcharium): Mac app in Swift that shows CPU, GPU and memory as colour along the menu bar, with Claude and Antigravity usage beside the MacBook notch
+- [agent-terrarium](https://github.com/Arad-Afzali/agent-terrarium): desk pets on a spare phone or iPad that show what Claude Code and Antigravity agents are doing, with usage and other widgets above them
+
 ### Web
 
 - [secure-ordering-platform](https://github.com/Arad-Afzali/secure-ordering-platform): React and Express ordering app with session auth, optional TOTP 2FA and scrypt password hashing
