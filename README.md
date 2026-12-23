@@ -24,6 +24,7 @@ hosting infrastructure.
 
 - [notcharium](https://github.com/Arad-Afzali/notcharium): Mac app in Swift that shows CPU, GPU and memory as colour along the menu bar, with Claude and Antigravity usage beside the MacBook notch
 - [agent-terrarium](https://github.com/Arad-Afzali/agent-terrarium): desk pets on a spare phone or iPad that show what Claude Code and Antigravity agents are doing, with usage and other widgets above them
+- [call-recorder](https://github.com/Arad-Afzali/call-recorder): Mac app in Swift that records online calls and writes them down with Whisper on the Mac, with each side on its own track, based on the open source recorder quill
 
 ### Web
 
